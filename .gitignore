@@ -1,0 +1,34 @@
+# KiCad user-local project settings
+*.kicad_prl
+
+# Footprint library cache
+fp-info-cache
+
+# Lock files
+~*.lck
+*.lck
+
+# Autosave and temporary files
+_autosave-*
+*.tmp
+*~
+~*
+
+# Legacy and current backup files
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*-save.pro
+*-save.kicad_pcb
+
+# KiCad automatic backup/history directories
+*-backups/
+.history/
+
+# Generated output directories
+build/
+output/
+gerbers/
+fabrication/
